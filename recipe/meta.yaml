@@ -3,7 +3,7 @@
 
 package:
   name: r-disco
-  version: {{ version|replace("-", "_") }}
+  version: '{{ version|replace("-", "_") }}'
 
 source:
   url:
@@ -12,7 +12,7 @@ source:
   sha256: e39b7319758bc9b987a38a656505b58d5f890c3e4be619a400bc92e581837ba9
 
 build:
-  number: 5
+  number: 6
   noarch: generic
   rpaths:
     - lib/R/lib/
